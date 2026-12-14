@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.1.0",
+  "version": "1.2.0",
   "rules": [
     {
       "trigger": "aactual",
@@ -595,6 +595,14 @@
       "platform": "all"
     },
     {
+      "trigger": "ans",
+      "replacement": "and",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
       "trigger": "antoher",
       "replacement": "another",
       "language": "en",
@@ -853,6 +861,14 @@
     {
       "trigger": "arwnt",
       "replacement": "arent",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
+      "trigger": "askibg",
+      "replacement": "asking",
       "language": "en",
       "enabled": true,
       "preserveCase": true,
@@ -1419,8 +1435,16 @@
       "platform": "all"
     },
     {
-      "trigger": "botton",
-      "replacement": "button",
+      "trigger": "botton lip",
+      "replacement": "bottom lip",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
+      "trigger": "botton surgery",
+      "replacement": "bottom surgery",
       "language": "en",
       "enabled": true,
       "preserveCase": true,
@@ -1429,6 +1453,14 @@
     {
       "trigger": "boundarys",
       "replacement": "boundaries",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
+      "trigger": "brattyness",
+      "replacement": "brattiness",
       "language": "en",
       "enabled": true,
       "preserveCase": true,
@@ -1573,6 +1605,14 @@
     {
       "trigger": "callendar",
       "replacement": "calendar",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
+      "trigger": "can helo",
+      "replacement": "can help",
       "language": "en",
       "enabled": true,
       "preserveCase": true,
@@ -1892,7 +1932,7 @@
     },
     {
       "trigger": "comon",
-      "replacement": "common",
+      "replacement": "c'mon",
       "language": "en",
       "enabled": true,
       "preserveCase": true,
@@ -1941,6 +1981,14 @@
     {
       "trigger": "completly",
       "replacement": "completely",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
+      "trigger": "concent",
+      "replacement": "consent",
       "language": "en",
       "enabled": true,
       "preserveCase": true,
@@ -2357,6 +2405,22 @@
     {
       "trigger": "deafult",
       "replacement": "default",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
+      "trigger": "deamon",
+      "replacement": "demon",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
+      "trigger": "deamons",
+      "replacement": "demons",
       "language": "en",
       "enabled": true,
       "preserveCase": true,
@@ -3595,6 +3659,22 @@
       "platform": "all"
     },
     {
+      "trigger": "freetime",
+      "replacement": "free time",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
+      "trigger": "fron",
+      "replacement": "from",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
       "trigger": "frpm",
       "replacement": "from",
       "language": "en",
@@ -3755,6 +3835,14 @@
       "platform": "all"
     },
     {
+      "trigger": "gettibg",
+      "replacement": "getting",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
       "trigger": "girk",
       "replacement": "girl",
       "language": "en",
@@ -3843,6 +3931,14 @@
       "platform": "all"
     },
     {
+      "trigger": "gota",
+      "replacement": "gotta",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
       "trigger": "grabing",
       "replacement": "grabbing",
       "language": "en",
@@ -3853,6 +3949,14 @@
     {
       "trigger": "grap",
       "replacement": "grab",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
+      "trigger": "grib",
+      "replacement": "grip",
       "language": "en",
       "enabled": true,
       "preserveCase": true,
@@ -4019,8 +4123,16 @@
       "platform": "all"
     },
     {
-      "trigger": "helo",
-      "replacement": "hello",
+      "trigger": "helo her",
+      "replacement": "help her",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
+      "trigger": "helo me",
+      "replacement": "help me",
       "language": "en",
       "enabled": true,
       "preserveCase": true,
@@ -4099,6 +4211,14 @@
       "platform": "all"
     },
     {
+      "trigger": "hrip",
+      "replacement": "grip",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
       "trigger": "hte",
       "replacement": "the",
       "language": "en",
@@ -4149,6 +4269,14 @@
     {
       "trigger": "ibstead",
       "replacement": "instead",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
+      "trigger": "ibteresting",
+      "replacement": "interesting",
       "language": "en",
       "enabled": true,
       "preserveCase": true,
@@ -4693,6 +4821,14 @@
     {
       "trigger": "kibd",
       "replacement": "kind",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
+      "trigger": "kidnappibg",
+      "replacement": "kidnapping",
       "language": "en",
       "enabled": true,
       "preserveCase": true,
@@ -5363,6 +5499,14 @@
       "platform": "all"
     },
     {
+      "trigger": "nacked",
+      "replacement": "naked",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
       "trigger": "neccesary",
       "replacement": "necessary",
       "language": "en",
@@ -5539,6 +5683,14 @@
       "platform": "all"
     },
     {
+      "trigger": "ob",
+      "replacement": "on",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
       "trigger": "obession",
       "replacement": "obsession",
       "language": "en",
@@ -5653,14 +5805,6 @@
     {
       "trigger": "ontop",
       "replacement": "on top",
-      "language": "en",
-      "enabled": true,
-      "preserveCase": true,
-      "platform": "all"
-    },
-    {
-      "trigger": "ony",
-      "replacement": "only",
       "language": "en",
       "enabled": true,
       "preserveCase": true,
@@ -6075,6 +6219,14 @@
       "platform": "all"
     },
     {
+      "trigger": "pointly",
+      "replacement": "pointedly",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
       "trigger": "poinz",
       "replacement": "point",
       "language": "en",
@@ -6459,16 +6611,24 @@
       "platform": "all"
     },
     {
-      "trigger": "püermanent",
-      "replacement": "permanent",
+      "trigger": "pushibg",
+      "replacement": "pushing",
       "language": "en",
       "enabled": true,
       "preserveCase": true,
       "platform": "all"
     },
     {
-      "trigger": "pushibg",
-      "replacement": "pushing",
+      "trigger": "puöl",
+      "replacement": "pull",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
+      "trigger": "püermanent",
+      "replacement": "permanent",
       "language": "en",
       "enabled": true,
       "preserveCase": true,
@@ -6981,6 +7141,14 @@
     {
       "trigger": "rght",
       "replacement": "right",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
+      "trigger": "rhe",
+      "replacement": "the",
       "language": "en",
       "enabled": true,
       "preserveCase": true,
@@ -7523,6 +7691,14 @@
       "platform": "all"
     },
     {
+      "trigger": "snd",
+      "replacement": "and",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
       "trigger": "somehting",
       "replacement": "something",
       "language": "en",
@@ -7619,16 +7795,8 @@
       "platform": "all"
     },
     {
-      "trigger": "speciall",
-      "replacement": "special",
-      "language": "en",
-      "enabled": true,
-      "preserveCase": true,
-      "platform": "all"
-    },
-    {
       "trigger": "specialyl",
-      "replacement": "specially",
+      "replacement": "especially",
       "language": "en",
       "enabled": true,
       "preserveCase": true,
@@ -8141,6 +8309,22 @@
     {
       "trigger": "thesr",
       "replacement": "these",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
+      "trigger": "thex",
+      "replacement": "they",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
+      "trigger": "theyr",
+      "replacement": "their",
       "language": "en",
       "enabled": true,
       "preserveCase": true,
@@ -9363,6 +9547,14 @@
       "platform": "all"
     },
     {
+      "trigger": "woth",
+      "replacement": "with",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
       "trigger": "woud",
       "replacement": "would",
       "language": "en",
@@ -9547,6 +9739,14 @@
       "platform": "all"
     },
     {
+      "trigger": "yoi",
+      "replacement": "you",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
       "trigger": "yoir",
       "replacement": "your",
       "language": "en",
@@ -9637,6 +9837,22 @@
     {
       "trigger": "ypur",
       "replacement": "your",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
+      "trigger": "öater",
+      "replacement": "later",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
+      "trigger": "öet",
+      "replacement": "let",
       "language": "en",
       "enabled": true,
       "preserveCase": true,
