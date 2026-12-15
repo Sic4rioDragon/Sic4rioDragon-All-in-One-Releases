@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.2.0",
+  "version": "1.3.0",
   "rules": [
     {
       "trigger": "aactual",
@@ -677,6 +677,14 @@
     {
       "trigger": "apologoze",
       "replacement": "apologize",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
+      "trigger": "apolozing",
+      "replacement": "apologizing",
       "language": "en",
       "enabled": true,
       "preserveCase": true,
@@ -2067,6 +2075,14 @@
       "platform": "all"
     },
     {
+      "trigger": "conginue",
+      "replacement": "continue",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
       "trigger": "congratualations",
       "replacement": "congratulations",
       "language": "en",
@@ -2725,6 +2741,14 @@
     {
       "trigger": "discusting",
       "replacement": "disgusting",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
+      "trigger": "disect",
+      "replacement": "dissect",
       "language": "en",
       "enabled": true,
       "preserveCase": true,
@@ -4755,6 +4779,14 @@
       "platform": "all"
     },
     {
+      "trigger": "jusf",
+      "replacement": "just",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
       "trigger": "jusg",
       "replacement": "just",
       "language": "en",
@@ -4869,6 +4901,14 @@
     {
       "trigger": "knowlege",
       "replacement": "knowledge",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
+      "trigger": "kove",
+      "replacement": "love",
       "language": "en",
       "enabled": true,
       "preserveCase": true,
@@ -5181,6 +5221,14 @@
     {
       "trigger": "massivly",
       "replacement": "massively",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
+      "trigger": "mattee",
+      "replacement": "matter",
       "language": "en",
       "enabled": true,
       "preserveCase": true,
@@ -7651,6 +7699,14 @@
       "platform": "all"
     },
     {
+      "trigger": "slighgly",
+      "replacement": "slightly",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
       "trigger": "slightlx",
       "replacement": "slightly",
       "language": "en",
@@ -7660,6 +7716,14 @@
     },
     {
       "trigger": "slighty",
+      "replacement": "slightly",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
+      "trigger": "sllightly",
       "replacement": "slightly",
       "language": "en",
       "enabled": true,
@@ -7869,6 +7933,14 @@
     {
       "trigger": "squeeks",
       "replacement": "squeaks",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
+      "trigger": "sqzeezing",
+      "replacement": "squeezing",
       "language": "en",
       "enabled": true,
       "preserveCase": true,
@@ -8973,6 +9045,14 @@
     {
       "trigger": "usualy",
       "replacement": "usually",
+      "language": "en",
+      "enabled": true,
+      "preserveCase": true,
+      "platform": "all"
+    },
+    {
+      "trigger": "valled",
+      "replacement": "called",
       "language": "en",
       "enabled": true,
       "preserveCase": true,
